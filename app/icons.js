@@ -6,14 +6,24 @@
 const svg = (inner, kind) =>
   `<svg class="store-icon" viewBox="0 0 26 26" width="100%" height="100%" role="img" data-icon="${kind}">${inner}</svg>`;
 
-const box = (fill, radius = 6) => `<rect x="0.5" y="0.5" width="25" height="25" rx="${radius}" fill="${fill}" data-icon="brand"/>`;
+// Every tile carries a hairline inner bevel over its brand fill. It is a rim, not a brand claim: it keeps a dark
+// tile from bleeding into the page and gives each mark a third tone at 26px. The six stores the brief specifies
+// literally (Amazon, Walmart, Macy's, Target, Best Buy, Kohl's) keep their literal shapes and get the rim here.
+const RIM = 'rgba(255,255,255,0.32)';
+const rim = (radius) =>
+  `<rect x="1.4" y="1.4" width="23.2" height="23.2" rx="${Math.max(radius - 1, 0.6).toFixed(2)}" fill="none" stroke="${RIM}" stroke-width="0.9" data-icon="brand"/>`;
+
+const box = (fill, radius = 6) =>
+  `<rect x="0.5" y="0.5" width="25" height="25" rx="${radius}" fill="${fill}" data-icon="brand"/>${rim(radius)}`;
 
 const FALLBACKS = {
   Amazon: ['brand', `<rect x="0.5" y="0.5" width="25" height="25" rx="6" fill="#232F3E" data-icon="brand"/>
+    ${rim(6)}
     <text x="13" y="14" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF" data-icon="brand">a</text>
     <path d="M5 17 Q13 23 21 16" fill="none" stroke="#FF9900" stroke-width="2.2" stroke-linecap="round" data-icon="brand"/>
     <path d="M19 13.8 L21.6 15.6 L18.6 17.4" fill="none" stroke="#FF9900" stroke-width="1.6" stroke-linecap="round" data-icon="brand"/>`],
   Walmart: ['brand', `<rect x="0.5" y="0.5" width="25" height="25" rx="6" fill="#0071CE" data-icon="brand"/>
+    ${rim(6)}
     ${[0, 60, 120, 180, 240, 300]
       .map((deg) => {
         const rad = (deg * Math.PI) / 180;
@@ -37,11 +47,14 @@ const FALLBACKS = {
   Target: ['brand', `<circle cx="13" cy="13" r="12.4" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" data-icon="brand"/>
     <circle cx="13" cy="13" r="10" fill="#CC0000" data-icon="brand"/>
     <circle cx="13" cy="13" r="6.2" fill="#FFFFFF" data-icon="brand"/>
-    <circle cx="13" cy="13" r="3.6" fill="#CC0000" data-icon="brand"/>`],
+    <circle cx="13" cy="13" r="3.6" fill="#CC0000" data-icon="brand"/>
+    <circle cx="13" cy="13" r="11.3" fill="none" stroke="${RIM}" stroke-width="0.9" data-icon="brand"/>`],
   'Best Buy': ['brand', `<rect x="0.5" y="0.5" width="25" height="25" rx="6" fill="#0046BE" data-icon="brand"/>
+    ${rim(6)}
     <path d="M6 8 L16 8 L21 13 L16 18 L6 18 Z" fill="#FFE000" data-icon="brand"/>
     <circle cx="9" cy="13" r="1.6" fill="#0046BE" data-icon="brand"/>`],
   'Kohl’s': ['brand', `<rect x="0.5" y="0.5" width="25" height="25" rx="6" fill="#000000" data-icon="brand"/>
+    ${rim(6)}
     <text x="13" y="14" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF" data-icon="brand">K</text>`],
   eBay: ['brand', box('#E53238') + `<text x="13" y="17" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF" data-icon="brand">e</text>`],
   Woot: ['brand', box('#008347') + `<path d="M8 7 L8 19 L18 7" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" data-icon="brand"/>`],
@@ -127,6 +140,7 @@ export function iconOf(store) {
   const colour = FALLBACK_COLOUR[store] ?? '#374151';
   const letter = String(store || '?').trim().charAt(0).toUpperCase();
   return svg(`<rect x="0.5" y="0.5" width="25" height="25" rx="6" fill="${colour}" data-icon="fallback"/>
+    ${rim(6)}
     <text x="13" y="14" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF" data-icon="fallback">${letter}</text>`, 'fallback');
 }
 
