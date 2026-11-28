@@ -21,24 +21,6 @@ export const deals09 = [
   endsAt: "November 29"
  },
  {
-  id: "blokus-strategy-board-game-target",
-  title: "Blokus Strategy Board Game",
-  store: "Target",
-  category: "Toys",
-  price: 13.99,
-  was: 19.99,
-  wasMarker: "(reg. $19.99)",
-  url: null,
-  seenAt: "2026-11-27T19:03:13Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Through November 29th, hurry over to Target.com where you can grab the Blokus Strategy Board Game for just $13.99 (reg. $19.99) as part of their Black Friday Sale!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: "November 29"
- },
- {
   id: "kobalt-2-drawer-mini-toolbox-lowes",
   title: "Kobalt 2-Drawer Mini Toolbox",
   store: "Lowe’s",
@@ -55,24 +37,6 @@ export const deals09 = [
   lowClaim: null,
   code: null,
   endsAt: null
- },
- {
-  id: "votive-candle-advent-calendar-kohls",
-  title: "25 Days of Christmas Votive Candle Advent Calendar",
-  store: "Kohl’s",
-  category: "Home",
-  price: 24.99,
-  was: 49.99,
-  wasMarker: "(reg. $49.99)",
-  url: null,
-  seenAt: "2026-11-27T15:23:11Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Through November 28th, hurry over to Kohls.com to snag this 25 Days of Christmas Votive Candle Advent Calendar for just $24.99 (reg. $49.99) as part of their Black Friday Sale!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: "November 28"
  },
  {
   id: "ugg-avery-reversible-throw-macys",
