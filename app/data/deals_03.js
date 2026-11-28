@@ -1,4 +1,4 @@
-// Deals 49–72 of the curated set, continuing the same order. The console and game items here are the ones whose
+// The third hand-written part, continuing the same order. The console and game items here are the ones whose
 // feed text printed a plain "$30 (Reg. $70)" line; nothing about them was taken from a product page. Titles keep
 // the feed's own wording, so a shopper can search the store for exactly the string the source used.
 
@@ -54,24 +54,6 @@ export const deals03 = [
    quote: "Cordless Leaf Blower Set w/ 2 Batteries Just $35.99 Shipped on Amazon (Reg. $60) For a limited time, head over to Amazon where you can grab this Plymax Cordless Handheld Leaf Blower w/ 2 Batteries & Charger for just $35.99 shipped"
   },
   lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "airpods-pro-3-amazon",
-  title: "AirPods Pro 3",
-  store: "Amazon",
-  category: "Audio",
-  price: 149,
-  was: 249,
-  wasMarker: "(Reg. $249",
-  url: null,
-  seenAt: "2026-11-27T08:39:00Z",
-  source: {
-   name: "9to5Toys",
-   quote: "AirPods Pro 3 $149 (Reg. $249) – $100 off, All-time low"
-  },
-  lowClaim: "all-time low",
   code: null,
   endsAt: null
  },
@@ -214,24 +196,6 @@ export const deals03 = [
   source: {
    name: "9to5Toys",
    quote: "Ghost of Yōtei $35 (Reg. $55+)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "casper-element-queen-memory-foam-mattress-casper",
-  title: "Casper Element Queen Memory Foam Mattress",
-  store: "Casper",
-  category: "Home",
-  price: 426,
-  was: 645,
-  wasMarker: "(Reg. $645",
-  url: null,
-  seenAt: "2026-11-27T19:18:34Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Buy for $426 (Reg. $645)"
   },
   lowClaim: null,
   code: null,
