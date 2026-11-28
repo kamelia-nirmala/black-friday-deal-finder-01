@@ -1,4 +1,4 @@
-// Deals 1–24 of the curated set, best cut first. Every price, comparison price and low claim below was printed by
+// The first hand-written part of the set, best cut first. Every price, comparison price and low claim below was printed by
 // the feed item named in `source`, and `source.quote` is the sentence of that item which prints both numbers.
 // Nothing here was fetched from a store page; the feed text is the only input. `url` stays null unless the item
 // itself printed a direct product link on the store's own domain, so a card without one says so rather than
@@ -96,78 +96,6 @@ export const deals01 = [
   endsAt: null
  },
  {
-  id: "oeak-women-s-jelly-bras-amazon",
-  title: "OEAK Women’s Jelly Bras",
-  store: "Amazon",
-  category: "Apparel",
-  price: 7.83,
-  was: 24.99,
-  wasMarker: "(regularly $24.99",
-  url: null,
-  seenAt: "2026-11-27T12:19:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "For a limited time, head to Amazon where you can score these OEAK Women’s Jelly Bras for as low as $7.83 (regularly $24.99) when you use promo code OW66FMAB at checkout!"
-  },
-  lowClaim: null,
-  code: "OW66FMAB",
-  endsAt: null
- },
- {
-  id: "usx-mount-full-motion-tv-wall-mount-for-26-65-tvs-at-walmart",
-  title: "USX MOUNT Full Motion TV Wall Mount for 26\"–65\" TVs at Walmart",
-  store: "Walmart",
-  category: "TV & monitors",
-  price: 14.99,
-  was: 44.99,
-  wasMarker: "regular price of $44.99",
-  url: null,
-  seenAt: "2026-11-28T03:03:54Z",
-  source: {
-   name: "Slickdeals",
-   quote: "You can grab the USX MOUNT Full Motion TV Wall Mount for 26\"–65\" TVs at Walmart for $14.99 (down 67% from the regular price of $44.99) when you apply promo code J42GQW72 at checkout."
-  },
-  lowClaim: null,
-  code: "J42GQW72",
-  endsAt: null
- },
- {
-  id: "amazon-fire-tv-stick-4k-newest-model-amazon",
-  title: "Amazon Fire TV Stick 4K (Newest Model)",
-  store: "Amazon",
-  category: "TV & monitors",
-  price: 20,
-  was: 60,
-  wasMarker: "(Reg. $60",
-  url: null,
-  seenAt: "2026-11-27T17:07:58Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Buy for $20 (Reg. $60)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "freshdew-1500w-ptc-ceramic-space-heater-walmart",
-  title: "FRESHDEW 1500W PTC Ceramic Space Heater",
-  store: "Walmart",
-  category: "Home",
-  price: 39.99,
-  was: 119.89,
-  wasMarker: "(regularly $119.89",
-  url: null,
-  seenAt: "2026-11-27T02:50:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Hurry over to Walmart.com where you can snag this FRESHDEW 1500W PTC Ceramic Space Heater for just $39.99 shipped (regularly $119.89) during Walmart’s Black Friday Sale!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
   id: "girool-15-6-full-hd-touchscreen-digital-calendar-fam-walmart",
   title: "GIROOL 15.6\" Full HD Touchscreen Digital Calendar",
   store: "Walmart",
@@ -186,24 +114,6 @@ export const deals01 = [
   endsAt: null
  },
  {
-  id: "brooklyn-home-goods-foldable-rolling-tote-walmart",
-  title: "Brooklyn Home Goods Foldable Rolling Tote",
-  store: "Walmart",
-  category: "Home",
-  price: 19,
-  was: 49.99,
-  wasMarker: "(regularly $49.99",
-  url: null,
-  seenAt: "2026-11-28T01:10:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Through November 29th, hurry over to Walmart.com where you can snag this Brooklyn Home Goods Foldable Rolling Tote for just $19 (regularly $49.99) during Walmart’s Black Friday Sale!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: "November 29"
- },
- {
   id: "brooks-running-shoes-woot",
   title: "Brooks Running Shoes",
   store: "Woot",
@@ -220,24 +130,6 @@ export const deals01 = [
   lowClaim: null,
   code: null,
   endsAt: null
- },
- {
-  id: "free-people-women-s-sweater-macys",
-  title: "Free People Women’s Sweater",
-  store: "Macy’s",
-  category: "Apparel",
-  price: 49.99,
-  was: 128,
-  wasMarker: "(Reg. $128",
-  url: null,
-  seenAt: "2026-11-27T11:22:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Through November 30th, click over to Macys.com where you can snag this Free People Women’s Oversized Sweater on sale for just $49.99 shipped (regularly $128) as part of their Black Friday Sale!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: "November 30"
  },
  {
   id: "merkury-innovations-jellyfish-lamp-walmart",
