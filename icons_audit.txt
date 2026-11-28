@@ -1,15 +1,12 @@
-IKON TOKO — Underlist U3, potongan 1
 Sumber: app/icons.js (SVG inline, viewBox 0 0 26 26). Tidak ada file gambar baru, font eksternal, atau permintaan jaringan.
 Spesifikasi harfiah dipakai untuk: Amazon, Walmart, Macy’s, Target, Best Buy, Kohl’s.
-Tanda merek sederhana (brand) digambar sendiri untuk 49 toko lainnya dari STORE_DOMAINS di app/data/stores.js.
-Fallback (kotak membulat berwarna merek + huruf pertama putih) dipakai untuk 0 toko: semua toko dalam daftar memiliki tanda merek.
+Tanda merek sederhana (brand) digambar sendiri untuk toko lain yang dipakai data, termasuk tiga toko baru dari
+potongan 2: SamsClub.com, JCPenney, dan Coach Outlet. Fallback (kotak membulat berwarna merek + huruf pertama
+putih) disediakan untuk toko tak dikenal; tidak ada deal yang memakainya saat ini.
 
-BRAND (55):
-Amazon, Walmart, Macy’s, Target, Best Buy, Kohl’s, eBay, Woot, Costco, Sam’s Club, Lowe’s, Home Depot, Newegg, B&H Photo, Dell, Lenovo, Samsung, LEGO, Nike, Adidas, Meijer, Ulta Beauty, Sephora, Chewy, Wayfair, GameStop, Nordstrom, Staples, Petco, Crocs, Under Armour, Bath & Body Works, EcoFlow, Anker, Dyson, Shark, Ninja, Keurig, Casper, Huel, CeraVe, Olipop, Velotric, Yozma, Govee, Keychron, Baseus, Aqara, Tapo, Ember, Namecheap, Merrell, Krispy Kreme.
-
-FALLBACK (0):
-(none)
+Jumlah toko dengan data-icon="brand" pada data saat ini: 21 dari 21 toko (110 deal).
+Jumlah deal memakai ikon brand: 110. Jumlah deal memakai fallback: 0.
 
 Dipakai pada kartu (26x26 px), halaman detail (30x30 px), dan baris tabel board (26x26 px).
-Tiap elemen ikon membawa atribut data-icon="brand" atau data-icon="fallback"; pembungkus span bertanda role="img" dan aria-label berisi nama toko.
-Jumlah toko dengan data-icon="brand" pada data saat ini: 16 dari 16 toko (96 deal).
+Tiap elemen ikon membawa atribut data-icon="brand" atau data-icon="fallback"; pembungkus span bertanda role="img" dan
+aria-label berisi nama toko.
