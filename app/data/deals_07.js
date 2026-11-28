@@ -21,24 +21,6 @@ export const deals07 = [
   endsAt: null
  },
  {
-  id: "wonder-nation-girls-brief-underwear-5-pack-walmart",
-  title: "Wonder Nation Girls Brief Underwear 5-Pack",
-  store: "Walmart",
-  category: "Apparel",
-  price: 2,
-  was: 4.98,
-  wasMarker: "(reg. $4.98",
-  url: null,
-  seenAt: "2026-11-27T22:00:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Wonder Nation Girls Brief Underwear 5-Pack Only $2 (reg. $4.98)!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: "November 29"
- },
- {
   id: "no-boundaries-sleep-set-walmart",
   title: "No Boundaries Sleep Set",
   store: "Walmart",
