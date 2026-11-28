@@ -286,6 +286,14 @@ main {
   box-shadow: var(--shadow);
 }
 
+.filters-toggle {
+  display: none;
+}
+
+.filter-fields {
+  display: contents;
+}
+
 .field {
   display: flex;
   flex-direction: column;
@@ -666,14 +674,14 @@ main {
 }
 
 .d-head {
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 
 .d-kicker {
   display: flex;
   align-items: center;
   gap: 7px;
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   font-size: 12.5px;
   color: var(--ink-2);
 }
@@ -694,9 +702,9 @@ main {
 }
 
 .d-title {
-  margin: 0 0 10px;
-  font-size: 31px;
-  line-height: 1.16;
+  margin: 0 0 8px;
+  font-size: 29px;
+  line-height: 1.14;
   letter-spacing: -0.025em;
   max-width: 26ch;
 }
@@ -722,7 +730,7 @@ main {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 
 .d-compare-one {
@@ -766,7 +774,7 @@ main {
   display: grid;
   grid-template-columns: 1.15fr 1fr;
   gap: 18px;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 
 .d-block {
@@ -832,7 +840,7 @@ main {
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
-  margin-bottom: 26px;
+  margin-bottom: 20px;
 }
 
 .go-lg {
@@ -852,13 +860,20 @@ main {
 
 .d-related {
   border-top: 1px solid var(--line);
-  padding-top: 20px;
+  padding-top: 12px;
 }
 
 .d-related .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
+}
+
+/* The related cards are a preview of the store's other deals, so they run a touch tighter than a list card:
+   the same content at a smaller rhythm, which keeps all three whole inside a 900px-tall desktop frame. */
+.d-related .card {
+  gap: 5px;
+  padding: 10px 12px 8px;
 }
 
 /* ---------------------------------------------------------------- board */
@@ -1026,24 +1041,26 @@ main {
 
 @media (max-width: 720px) {
   .masthead-in {
-    padding: 10px 14px 10px;
-    gap: 8px;
+    padding: 7px 12px 7px;
+    gap: 5px;
   }
   .brand {
     min-width: 0;
     gap: 8px;
   }
   .brand-text h1 {
-    font-size: 20px;
+    font-size: 19px;
   }
   .tagline {
-    font-size: 11px;
+    font-size: 10.5px;
     max-width: none;
   }
   .stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     margin: 0;
     width: 100%;
-    gap: 8px;
+    gap: 4px 8px;
     justify-content: space-between;
   }
   .stat {
@@ -1051,20 +1068,22 @@ main {
     flex: 1 1 0;
   }
   .stat dt {
-    font-size: 8.5px;
-    letter-spacing: 0.03em;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    font-size: 8px;
+    letter-spacing: 0.01em;
+    line-height: 1.2;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
   }
   .stat dd {
-    font-size: 15px;
+    font-size: 14px;
+    line-height: 1.15;
   }
   main {
-    padding: 10px 12px 40px;
+    padding: 8px 12px 40px;
   }
   .panel {
-    padding: 8px 9px 8px;
+    padding: 6px 8px 6px;
   }
   /* On a phone the band row explains itself (each tile is labelled and carries its count), so the panel heading is
      dropped rather than spending a line of a 844px screen on it. */
@@ -1087,7 +1106,7 @@ main {
     grid-template-areas: "label" "count";
     grid-template-columns: 1fr;
     gap: 0;
-    padding: 6px 5px 5px;
+    padding: 5px 4px 4px;
     text-align: center;
   }
   .band-label {
@@ -1103,12 +1122,37 @@ main {
     display: none;
   }
   .controls {
+    grid-template-columns: 1fr auto;
+    gap: 6px;
+    padding: 7px 8px;
+    margin-top: 8px;
+  }
+  .filters-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 34px;
+    padding: 0 12px;
+    border: 1px solid var(--line-2);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .filter-fields {
+    display: grid;
+    grid-column: 1 / -1;
     grid-template-columns: 1fr 1fr;
     gap: 7px;
-    padding: 9px;
+  }
+  .filter-fields[hidden] {
+    display: none;
   }
   .field-search {
-    grid-column: 1 / -1;
+    grid-column: 1;
   }
   .field input,
   .field select {
@@ -1120,13 +1164,14 @@ main {
     font-size: 11.5px;
   }
   .meta-row {
-    margin: 8px 2px 8px;
+    margin: 6px 2px;
     gap: 8px;
+    min-height: 0;
   }
   .results,
   .d-related .grid {
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 8px;
   }
   .card-title {
     -webkit-line-clamp: 2;
@@ -1161,22 +1206,46 @@ main {
 /* A 390px phone is the width the screenshots are taken at; the single-column rules above already cover it, and
    this block only tightens the type so whole cards still fit a full 844px screen without clipping. */
 @media (max-width: 420px) {
-  .now {
-    font-size: 21px;
+  .brand-text h1 {
+    font-size: 18px;
   }
-  /* One line, clipped rather than wrapped: the full sentence is in the footer, and on a phone the masthead should not
-     spend three lines of an 844px screen repeating it. */
   .tagline {
-    white-space: nowrap;
-    text-overflow: ellipsis;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
     max-width: 100%;
+    line-height: 1.3;
+  }
+  .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .stat dt {
+    font-size: 7.5px;
+  }
+  .stat dd {
+    font-size: 12px;
   }
   .card {
-    padding: 11px 12px 9px;
-    gap: 5px;
+    padding: 8px 11px 6px;
+    gap: 3px;
+  }
+  .card-foot {
+    padding-top: 4px;
+  }
+  .go {
+    padding: 4px 10px;
+    font-size: 12px;
+  }
+  .now {
+    font-size: 20px;
   }
   .card-title {
-    font-size: 14.5px;
+    font-size: 14px;
+    -webkit-line-clamp: 1;
+    line-height: 1.25;
+  }
+  .card-foot {
+    margin-top: 0;
   }
   .band-label {
     font-size: 9.5px;
