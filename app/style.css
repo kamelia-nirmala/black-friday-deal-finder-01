@@ -444,15 +444,21 @@ main {
 .tile {
   display: grid;
   place-items: center;
-  width: 22px;
-  height: 22px;
+  width: 26px;
+  height: 26px;
   flex: none;
   border-radius: 5px;
-  background: var(--ink);
-  color: var(--paper-2);
+  overflow: hidden;
+  background: transparent;
   font-size: 9.5px;
   font-weight: 700;
   letter-spacing: 0.02em;
+}
+
+.tile .store-icon {
+  display: block;
+  width: 26px;
+  height: 26px;
 }
 
 .store {
@@ -666,9 +672,14 @@ main {
 }
 
 .tile-lg {
-  width: 26px;
-  height: 26px;
+  width: 30px;
+  height: 30px;
   font-size: 10.5px;
+}
+
+.tile-lg .store-icon {
+  width: 30px;
+  height: 30px;
 }
 
 .dot {
