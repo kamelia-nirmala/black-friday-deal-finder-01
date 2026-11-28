@@ -93,7 +93,8 @@ function priceBlock(deal) {
   return `<p class="price"><span class="now">${usd(deal.price)}</span>
       <span class="was"><s>${usd(deal.was)}</s></span>
       <span class="cut">−${cut}%</span>
-      <span class="save">save ${usd(save)}</span></p>`;
+      <span class="save">save ${usd(save)}</span></p>
+      ${cut >= 70 ? '<p class="cut-note">Reg. price printed by source, not checked</p>' : ''}`;
 }
 
 function storeButton(deal, size = '') {
