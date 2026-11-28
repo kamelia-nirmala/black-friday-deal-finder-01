@@ -1,5 +1,5 @@
-// Deals 73–96, the last part of the curated set. Together the four files hold 96 deals from 16 stores and 7
-// publishers, every one of them a physical product whose feed item printed both the sale price and a comparison
+// The last part of the original hand-written set. These four files hold the first block of physical products,
+// every one of them a product whose feed item printed both the sale price and a comparison
 // price. Membership sign-ups, gift cards, free-shipping thresholds and editorial round-ups were left out on
 // purpose: they are not products, and a price on them is not a deal a shopper can compare.
 
@@ -59,42 +59,6 @@ export const deals04 = [
   endsAt: "November 27"
  },
  {
-  id: "baseus-6-in-1-70w-retractable-usb-c-travel-adapter-baseus",
-  title: "Baseus 6-in-1 70W Retractable USB-C Travel Adapter",
-  store: "Baseus",
-  category: "Charging & power",
-  price: 36,
-  was: 50,
-  wasMarker: "(Reg. $50",
-  url: null,
-  seenAt: "2026-11-27T08:31:54Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Buy for $36 (Reg. $50)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "goveelife-7l-smart-humidifier-max-govee",
-  title: "GoveeLife 7L Smart Humidifier Max",
-  store: "Govee",
-  category: "Smart home",
-  price: 66,
-  was: 90,
-  wasMarker: "(Reg. $90",
-  url: null,
-  seenAt: "2026-11-27T15:14:24Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Buy for $66 (Reg. $90)"
-  },
-  lowClaim: "all-time low",
-  code: null,
-  endsAt: null
- },
- {
   id: "no-boundaries-women-s-cargo-pants-walmart",
   title: "No Boundaries Women’s Cargo Pants",
   store: "Walmart",
@@ -113,24 +77,6 @@ export const deals04 = [
   endsAt: null
  },
  {
-  id: "aqara-uwb-smart-lock-u400-aqara",
-  title: "Aqara UWB Smart Lock U400",
-  store: "Aqara",
-  category: "Smart home",
-  price: 200,
-  was: 270,
-  wasMarker: "(Reg. $270",
-  url: null,
-  seenAt: "2026-11-27T16:02:26Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Buy for $200 (Reg. $270)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
   id: "keychron-b2-pro-ultra-slim-wireless-keyboard-for-mac-keychron",
   title: "Keychron B2 Pro Ultra-Slim Wireless Keyboard for Mac/Windows",
   store: "Keychron",
@@ -143,24 +89,6 @@ export const deals04 = [
   source: {
    name: "9to5Toys",
    quote: "Buy for $32 (Reg. $40)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "huel-black-edition-protein-powder-huel",
-  title: "Huel Black Edition Protein Powder",
-  store: "Huel",
-  category: "Kitchen & food",
-  price: 48,
-  was: 60,
-  wasMarker: "(Reg. $60",
-  url: null,
-  seenAt: "2026-11-27T19:13:50Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Buy for $48 (Reg. $60)"
   },
   lowClaim: null,
   code: null,
