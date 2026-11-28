@@ -23,24 +23,6 @@ export const deals04 = [
   endsAt: null
  },
  {
-  id: "nex-playground-amazon",
-  title: "Nex Playground",
-  store: "Amazon",
-  category: "Gaming",
-  price: 209,
-  was: 299,
-  wasMarker: "(reg $299",
-  url: null,
-  seenAt: "2026-11-27T19:02:13Z",
-  source: {
-   name: "Passion for Savings",
-   quote: "Nex Playground JUST $209(reg $299)!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
   id: "cerave-night-cream-with-peptides-niacinamide-1-7oz-cerave",
   title: "CeraVe Night Cream with Peptides & Niacinamide, 1.7oz",
   store: "CeraVe",
@@ -53,42 +35,6 @@ export const deals04 = [
   source: {
    name: "9to5Toys",
    quote: "Buy for $11 (Reg. $15.50)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "kirby-air-riders-amazon",
-  title: "Kirby Air Riders",
-  store: "Amazon",
-  category: "Gaming",
-  price: 50,
-  was: 70,
-  wasMarker: "(Reg. $70",
-  url: null,
-  seenAt: "2026-11-27T14:23:48Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Kirby Air Riders $50 (Reg. $70)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "marvel-s-wolverine-amazon",
-  title: "Marvel’s Wolverine",
-  store: "Amazon",
-  category: "Gaming",
-  price: 50,
-  was: 70,
-  wasMarker: "(Reg. $70",
-  url: null,
-  seenAt: "2026-11-27T14:23:48Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Marvel’s Wolverine $50 (Reg. $70)"
   },
   lowClaim: null,
   code: null,
@@ -131,24 +77,6 @@ export const deals04 = [
   endsAt: null
  },
  {
-  id: "shark-neverchange-compact-pro-air-purifier-in-select-amazon",
-  title: "Shark NeverChange Compact Pro Air Purifier in select colors",
-  store: "Amazon",
-  category: "Home",
-  price: 129.99,
-  was: 179.99,
-  wasMarker: "(regularly $179.99",
-  url: null,
-  seenAt: "2026-11-28T00:35:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "For a limited time, head over to Amazon where you can grab the Shark NeverChange Compact Pro Air Purifier in select colors for just $129.99 shipped (regularly $179.99)!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
   id: "goveelife-7l-smart-humidifier-max-govee",
   title: "GoveeLife 7L Smart Humidifier Max",
   store: "Govee",
@@ -185,24 +113,6 @@ export const deals04 = [
   endsAt: null
  },
  {
-  id: "super-mario-party-jamboree-nintendo-switch-2-edition-amazon",
-  title: "Super Mario Party Jamboree – Nintendo Switch 2 Edition",
-  store: "Amazon",
-  category: "Gaming",
-  price: 59,
-  was: 80,
-  wasMarker: "(Reg. $80",
-  url: null,
-  seenAt: "2026-11-27T14:23:48Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Super Mario Party Jamboree – Nintendo Switch 2 Edition $59 (Reg. $80)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
   id: "aqara-uwb-smart-lock-u400-aqara",
   title: "Aqara UWB Smart Lock U400",
   store: "Aqara",
@@ -215,60 +125,6 @@ export const deals04 = [
   source: {
    name: "9to5Toys",
    quote: "Buy for $200 (Reg. $270)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "elden-ring-tarnished-edition-nintendo-switch-2-amazon",
-  title: "ELDEN RING: Tarnished Edition – Nintendo Switch 2",
-  store: "Amazon",
-  category: "Gaming",
-  price: 60,
-  was: 80,
-  wasMarker: "(Reg. $80",
-  url: null,
-  seenAt: "2026-11-27T14:23:48Z",
-  source: {
-   name: "9to5Toys",
-   quote: "ELDEN RING: Tarnished Edition – Nintendo Switch 2 $60 (Reg. $80)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "lysol-all-purpose-cleaner-spray-4-pack-amazon",
-  title: "Lysol All Purpose Cleaner Spray 4-Pack",
-  store: "Amazon",
-  category: "Home",
-  price: 12.91,
-  was: 17,
-  wasMarker: "(Reg. $17",
-  url: null,
-  seenAt: "2026-11-27T21:15:13Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Lysol All Purpose Cleaner Spray 4-Pack Just $12.91 Shipped on Amazon (Reg. $17) For a limited time, hop over to Amazon to snag this Lysol All Purpose Cleaner Spray 32oz 4-Pack for $12.91 shipped (regularly $16.99) when you opt to Subscribe"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "codenames-board-game-2nd-edition-amazon",
-  title: "Codenames Board Game (2nd Edition)",
-  store: "Amazon",
-  category: "Toys & games",
-  price: 19.98,
-  was: 24.99,
-  wasMarker: "(regularly $24.99",
-  url: null,
-  seenAt: "2026-11-27T18:46:39Z",
-  source: {
-   name: "Hip2Save",
-   quote: "RUN over to Amazon where Prime members can score the Codenames Board Game (2nd Edition) for just $19.98 shipped (regularly $24.99) as part of their Black Friday Sale!"
   },
   lowClaim: null,
   code: null,
@@ -311,60 +167,6 @@ export const deals04 = [
   endsAt: null
  },
  {
-  id: "kingdom-hearts-collection-amazon",
-  title: "KINGDOM HEARTS Collection",
-  store: "Amazon",
-  category: "Gaming",
-  price: 60,
-  was: 75,
-  wasMarker: "(Reg. $75",
-  url: null,
-  seenAt: "2026-11-27T14:23:48Z",
-  source: {
-   name: "9to5Toys",
-   quote: "KINGDOM HEARTS Collection [I–III] $60 (Reg. $75)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "great-deals-on-highly-rated-foxybae-hair-care-foxyba-amazon",
-  title: "FoxyBae Volumizing Dry Shampoo Spray",
-  store: "Amazon",
-  category: "Beauty & jewellery",
-  price: 12.91,
-  was: 15.99,
-  wasMarker: "(reg. $15.99",
-  url: null,
-  seenAt: "2026-11-27T23:25:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "FoxyBae Volumizing Dry Shampoo Spray $12.91 (reg. $15.99) – Prime member price!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "hop-over-to-amazon-to-snag-this-befare-7-quart-metal-amazon",
-  title: "BeFare 7-quart Metal Colander with Wood Handles",
-  store: "Amazon",
-  category: "Other",
-  price: 29.99,
-  was: 36.75,
-  wasMarker: "(regularly $36.75",
-  url: null,
-  seenAt: "2026-11-27T19:13:36Z",
-  source: {
-   name: "Hip2Save",
-   quote: "For a limited time, hop over to Amazon to snag this BeFare 7-quart Metal Colander with Wood Handles for just $29.99 (regularly $36.75)!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
   id: "tapo-apple-home-ready-9-in-1-usb-c-outlet-extender-tapo",
   title: "Tapo Apple Home-ready 9-in-1 USB-C Outlet Extender",
   store: "Tapo",
@@ -382,40 +184,4 @@ export const deals04 = [
   code: null,
   endsAt: null
  },
- {
-  id: "control-resonant-amazon",
-  title: "CONTROL Resonant",
-  store: "Amazon",
-  category: "Gaming",
-  price: 50,
-  was: 60,
-  wasMarker: "(Reg. $60",
-  url: null,
-  seenAt: "2026-11-27T14:23:48Z",
-  source: {
-   name: "9to5Toys",
-   quote: "CONTROL Resonant $50 (Reg. $60)"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "women-s-stelle-suede-clogs-amazon",
-  title: "Women’s Stelle Suede Clogs",
-  store: "Amazon",
-  category: "Apparel",
-  price: 31.07,
-  was: 36.99,
-  wasMarker: "(reg. $36.99",
-  url: null,
-  seenAt: "2026-11-27T19:24:47Z",
-  source: {
-   name: "Hip2Save",
-   quote: "For a limited time, dash over to Amazon where Prime Members can score these Women’s Stelle Suede Clogs for just $31.07 shipped (reg. $36.99)!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- }
 ];
