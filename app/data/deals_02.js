@@ -1,4 +1,4 @@
-// Deals 25–48 of the curated set, in the same order as deals_01.js. Same rule as part 1: each price and each
+// The second hand-written part, in the same order as deals_01.js. Same rule as part 1: each price and each
 // comparison price is one the feed item printed, and `source.quote` is the run of that item's own text which names
 // the product and prints both numbers. A promo code is stored only where the item's text spells one out.
 
@@ -34,60 +34,6 @@ export const deals02 = [
   source: {
    name: "Money Saving Mom",
    quote: "Sports Research Collagen Peptides only $15.81 (Reg. $33!) Score a great price on these Sports Research Collagen Peptides!"
-  },
-  lowClaim: null,
-  code: null,
-  endsAt: null
- },
- {
-  id: "glocusent-mini-white-noise-machine-amazon",
-  title: "Glocusent Mini White Noise Machine",
-  store: "Amazon",
-  category: "Home",
-  price: 4.99,
-  was: 9.99,
-  wasMarker: "(regularly $9.99",
-  url: null,
-  seenAt: "2026-11-28T01:05:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "For a limited time, dash over to Amazon where you can snag this Glocusent Mini White Noise Machine for just $4.99 (regularly $9.99) when you use promo code TMLSI963 at checkout as part of their Black Friday Sale!"
-  },
-  lowClaim: null,
-  code: "TMLSI963",
-  endsAt: null
- },
- {
-  id: "bow-necklace-amazon",
-  title: "Bow Necklace",
-  store: "Amazon",
-  category: "Beauty & jewellery",
-  price: 4.99,
-  was: 10,
-  wasMarker: "(Reg. $10",
-  url: null,
-  seenAt: "2026-11-28T01:00:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Through November 26th or while supplies last, head over to Amazon and snag this adorable gold-plated Bow Necklace for just $4.99 when you enter the promo code Z0X1JJ60 at checkout (regularly $10+)."
-  },
-  lowClaim: null,
-  code: "Z0X1JJ60",
-  endsAt: "November 26"
- },
- {
-  id: "artika-sewing-kit-amazon",
-  title: "Artika Sewing Kit",
-  store: "Amazon",
-  category: "Other",
-  price: 5,
-  was: 9.99,
-  wasMarker: "(reg. $9.99",
-  url: null,
-  seenAt: "2026-11-27T01:10:00Z",
-  source: {
-   name: "Hip2Save",
-   quote: "Hop on over to Amazon where you can score this Artika Sewing Kit for just $5 (reg. $9.99)!"
   },
   lowClaim: null,
   code: null,
@@ -218,24 +164,6 @@ export const deals02 = [
   lowClaim: null,
   code: null,
   endsAt: "November 30"
- },
- {
-  id: "amazon-echo-time-smart-clock-amazon",
-  title: "Amazon Echo Time Smart Clock",
-  store: "Amazon",
-  category: "Smart home",
-  price: 100,
-  was: 200,
-  wasMarker: "(Reg. $200",
-  url: null,
-  seenAt: "2026-11-27T17:25:52Z",
-  source: {
-   name: "9to5Toys",
-   quote: "Buy for $100 (Reg. $200)"
-  },
-  lowClaim: "new low",
-  code: null,
-  endsAt: null
  },
  {
   id: "sweet-deals-on-select-roborock-vacuums-roborock-h60--amazon",
