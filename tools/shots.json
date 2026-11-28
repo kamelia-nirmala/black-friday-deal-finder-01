@@ -1,0 +1,41 @@
+{
+  "base": "http://127.0.0.1:8080/",
+  "shots": [
+    {
+      "shot": "1-cover.png",
+      "bytes": null,
+      "route": "list",
+      "visibleCards": 71,
+      "wholeCards": 6,
+      "meta": "Showing 71 of 85 deals",
+      "problems": []
+    },
+    {
+      "shot": "2-detail.png",
+      "bytes": null,
+      "route": "deal",
+      "visibleCards": null,
+      "wholeCards": null,
+      "meta": null,
+      "problems": []
+    },
+    {
+      "shot": "3-board.png",
+      "bytes": null,
+      "route": "board",
+      "visibleCards": null,
+      "wholeCards": null,
+      "meta": null,
+      "problems": []
+    },
+    {
+      "shot": "4-phone.png",
+      "bytes": null,
+      "route": "list",
+      "visibleCards": 71,
+      "wholeCards": 3,
+      "meta": "Showing 71 of 85 deals",
+      "problems": []
+    }
+  ]
+}
