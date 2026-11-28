@@ -4,7 +4,8 @@
 
 import { usd, saving, percentOff, hasWas, readLine, readDate } from './format.js';
 import { verdictOf, LEVELS, LEVEL_BY_ID, tally, evidenceLine } from './verdict.js';
-import { initials, directUrl } from './data/stores.js';
+import { directUrl } from './data/stores.js';
+import { iconOf } from './icons.js';
 
 export function esc(value) {
   return String(value ?? '')
@@ -107,7 +108,7 @@ export function card(deal) {
   return `<article class="card" data-id="${esc(deal.id)}">
       <a class="card-hit" href="#/deal/${encodeURIComponent(deal.id)}" aria-label="${esc(deal.title)} — details"></a>
       <header class="card-top">
-        <span class="tile" aria-hidden="true">${esc(initials(deal.store))}</span>
+        <span class="tile" role="img" aria-label="${esc(deal.store)} icon">${iconOf(deal.store)}</span>
         <span class="store">${esc(deal.store)}</span>
         <span class="cat">${esc(deal.category)}</span>
       </header>
@@ -184,7 +185,7 @@ export function renderDetail(deal, related) {
       <a class="back" href="#/">← All deals</a>
 
       <div class="d-head">
-        <p class="d-kicker"><span class="tile tile-lg" aria-hidden="true">${esc(initials(deal.store))}</span>
+        <p class="d-kicker"><span class="tile tile-lg" role="img" aria-label="${esc(deal.store)} icon">${iconOf(deal.store)}</span>
           ${esc(deal.store)} <span class="dot">·</span> ${esc(deal.category)}</p>
         <h1 class="d-title">${esc(deal.title)}</h1>
         <p class="d-verdict">${badge(deal)}<span class="d-reason">${esc(verdict.reason)}</span></p>
@@ -298,7 +299,7 @@ export function renderBoard(deals) {
           ${rows
             .map(
               (row) => `<tr>
-                <th scope="row"><span class="tile" aria-hidden="true">${esc(initials(row.store))}</span>${esc(row.store)}</th>
+                <th scope="row"><span class="tile" role="img" aria-label="${esc(row.store)} icon">${iconOf(row.store)}</span>${esc(row.store)}</th>
                 <td class="num">${row.count}</td>
                 <td class="num">${row.verified}</td>
                 <td class="num">${row.deepest === null ? '<span class="muted">—</span>' : `${row.deepest}%`}</td>
