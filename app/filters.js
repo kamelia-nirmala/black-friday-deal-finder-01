@@ -12,6 +12,7 @@ import { EMPTY_QUERY, isPristine } from './query.js';
 export { EMPTY_QUERY, isPristine };
 
 export const SORTS = [
+  { id: 'cover', label: 'Cover order' },
   { id: 'biggest-cut', label: 'Biggest cut' },
   { id: 'savings', label: 'Most money off' },
   { id: 'price-asc', label: 'Price, low to high' },
@@ -79,6 +80,18 @@ const savingOf = (deal) => (hasWas(deal) ? Math.round((deal.was - deal.price) * 
 export function sortDeals(deals, sortId) {
   const list = [...deals];
   switch (sortId) {
+    case 'cover':
+      return list.sort((a, b) => {
+        const rank = (deal) => {
+          const verdict = verdictOf(deal).id;
+          const tier = verdict === 'new-low' ? 0 : verdict === 'strong' ? 1 : verdict === 'routine' ? 2 : 3;
+          const cut = percentOff(deal);
+          return [tier, cut === null ? 1 : cut >= 70 ? 1 : 0, -(cut ?? 0)];
+        };
+        const ra = rank(a);
+        const rb = rank(b);
+        return ra[0] - rb[0] || ra[1] - rb[1] || ra[2] - rb[2] || a.price - b.price || a.store.localeCompare(b.store) || a.title.localeCompare(b.title);
+      });
     case 'savings':
       return list.sort((a, b) => savingOf(b) - savingOf(a) || a.price - b.price);
     case 'price-asc':
