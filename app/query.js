@@ -9,7 +9,7 @@ export const EMPTY_QUERY = {
   store: 'all',
   cut: 'any',
   verdict: 'all',
-  sort: 'biggest-cut',
+  sort: 'cover',
 };
 
 export function isPristine(query) {
