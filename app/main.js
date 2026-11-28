@@ -16,6 +16,7 @@ const results = document.getElementById('results');
 const query = { ...EMPTY_QUERY };
 let currentRoute = 'list';
 let api = null;
+document.getElementById('filter-fields').hidden = true;
 
 function applyHash({ keepScroll = false } = {}) {
   const scroll = window.scrollY;
@@ -126,6 +127,14 @@ document.addEventListener('change', (event) => {
 });
 
 document.addEventListener('click', (event) => {
+  const toggle = event.target.closest('#filters-toggle');
+  if (toggle) {
+    const open = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(open));
+    document.getElementById('filter-fields').hidden = !open;
+    return;
+  }
+
   const band = event.target.closest('[data-verdict]');
   if (band) {
     const id = band.dataset.verdict;
