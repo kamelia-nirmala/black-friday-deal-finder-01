@@ -43,21 +43,24 @@
             <label for="q">Search</label>
             <input id="q" type="search" placeholder="Product, store or source" autocomplete="off" spellcheck="false" />
           </div>
-          <div class="field">
-            <label for="cat">Category</label>
-            <select id="cat"></select>
-          </div>
-          <div class="field">
-            <label for="store">Store</label>
-            <select id="store"></select>
-          </div>
-          <div class="field">
-            <label for="cut">Discount</label>
-            <select id="cut"></select>
-          </div>
-          <div class="field">
-            <label for="sort">Sort</label>
-            <select id="sort"></select>
+          <button id="filters-toggle" class="filters-toggle" type="button" aria-expanded="false" aria-controls="filter-fields">Filters</button>
+          <div id="filter-fields" class="filter-fields">
+            <div class="field">
+              <label for="cat">Category</label>
+              <select id="cat"></select>
+            </div>
+            <div class="field">
+              <label for="store">Store</label>
+              <select id="store"></select>
+            </div>
+            <div class="field">
+              <label for="cut">Discount</label>
+              <select id="cut"></select>
+            </div>
+            <div class="field">
+              <label for="sort">Sort</label>
+              <select id="sort"></select>
+            </div>
           </div>
         </section>
 
