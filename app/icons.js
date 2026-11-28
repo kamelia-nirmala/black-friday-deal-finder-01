@@ -90,7 +90,16 @@ const FALLBACKS = {
   Namecheap: ['brand', box('#E11B22') + `<path d="M9 17 L9 9 L13 14 L17 9 L17 17" fill="none" stroke="#FFFFFF" stroke-width="2" data-icon="brand"/>`],
   Merrell: ['brand', box('#005A9C') + `<path d="M6 16 Q13 9 20 16" fill="none" stroke="#FFFFFF" stroke-width="2.4" data-icon="brand"/><path d="M9 18 L17 18" stroke="#FFFFFF" stroke-width="2" data-icon="brand"/>`],
   'Krispy Kreme': ['brand', box('#C8102E') + `<circle cx="13" cy="13" r="7" fill="#FFFFFF" data-icon="brand"/><circle cx="13" cy="13" r="3" fill="#C8102E" data-icon="brand"/>`],
+  'SamsClub.com': ['brand', box('#0067B1') + `<circle cx="13" cy="13" r="7" fill="none" stroke="#FFFFFF" stroke-width="2.4" data-icon="brand"/><path d="M9 17 L17 9" stroke="#FFFFFF" stroke-width="2.4" data-icon="brand"/>`],
+  JCPenney: ['brand', box('#0060A9') + `<path d="M8 6 L8 20 M18 6 L18 20 M8 13 L18 13" stroke="#FFFFFF" stroke-width="2.6" data-icon="brand"/>`],
+  'Coach Outlet': ['brand', box('#B31B1B') + `<path d="M8 18 L8 8 L18 8 L18 18 Z" fill="none" stroke="#FFFFFF" stroke-width="2.2" data-icon="brand"/><path d="M8 12 L18 12" stroke="#FFFFFF" stroke-width="2.2" data-icon="brand"/>`],
 };
+
+const EXTRA_BRANDS = {
+  Subway: ['brand', box('#00843D') + `<path d="M6 16 Q13 7 20 16" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" data-icon="brand"/>`],
+  Sonic: ['brand', box('#E4002B') + `<path d="M6 15 L20 15 M9 15 L9 10 Q13 6 17 10 L17 15" fill="none" stroke="#FFFFFF" stroke-width="2" data-icon="brand"/>`],
+};
+Object.assign(FALLBACKS, EXTRA_BRANDS);
 
 const FALLBACK_COLOUR = {
   Amazon: '#232F3E', Walmart: '#0071CE', Target: '#CC0000', 'Best Buy': '#0046BE',
@@ -107,6 +116,9 @@ const FALLBACK_COLOUR = {
   Govee: '#1B1B1B', Keychron: '#2B2B2B', Baseus: '#E60012', Aqara: '#1B9E7A',
   Tapo: '#0071CE', Ember: '#E65C28', Namecheap: '#E11B22', Merrell: '#005A9C',
   'Krispy Kreme': '#C8102E',
+  'SamsClub.com': '#0067B1', JCPenney: '#0060A9', 'Coach Outlet': '#B31B1B',
+  Subway: '#00843D',
+  Sonic: '#E4002B',
 };
 
 export function iconOf(store) {
