@@ -1,12 +1,68 @@
+Audit ikon toko — U3B — 29 Nov 2026
 Sumber: app/icons.js (SVG inline, viewBox 0 0 26 26). Tidak ada file gambar baru, font eksternal, atau permintaan jaringan.
-Spesifikasi harfiah dipakai untuk: Amazon, Walmart, Macy’s, Target, Best Buy, Kohl’s.
-Tanda merek sederhana (brand) digambar sendiri untuk toko lain yang dipakai data, termasuk tiga toko baru dari
-potongan 2: SamsClub.com, JCPenney, dan Coach Outlet. Fallback (kotak membulat berwarna merek + huruf pertama
-putih) disediakan untuk toko tak dikenal; tidak ada deal yang memakainya saat ini.
+Atribut data-icon kini jujur: "brand" hanya untuk enam toko yang bentuknya digambar mengikuti merek yang dikenal, "approx" untuk semua bentuk perkiraan. Tampilan (path, warna, ukuran, aria-label) tidak diubah.
 
-Jumlah toko dengan data-icon="brand" pada data saat ini: 21 dari 21 toko (110 deal).
-Jumlah deal memakai ikon brand: 110. Jumlah deal memakai fallback: 0.
+Nama toko | data-icon | Bentuk yang digambar
+Amazon | brand | Kotak hitam bertanda "a" dengan lengkungan oranye dan panah senyum Amazon.
+Walmart | brand | Kotak biru dengan enam jari bintang kuning yang memancar dari tengah.
+Macy’s | brand | Bintang merah lima sudut di atas kotak putih bergaris tepi.
+Target | brand | Empat lingkaran konsentris merah-putih menyerupai sasaran Target.
+Best Buy | brand | Tag kuning mencolok di atas kotak biru dengan titik lingkaran kecil.
+Kohl’s | brand | Huruf "K" putih di atas kotak hitam.
+eBay | approx | Kotak merah dengan huruf "e" putih; bukan susunan warna logo eBay.
+Woot | approx | Kotak hijau dengan goresan "W" putih; perkiraan tanda Woot, bukan bentuk resminya.
+Costco | approx | Kotak merah dengan atap dan badan toko putih; perkiraan, bukan tulisan Costco Wholesale.
+Sam’s Club | approx | Kotak biru dengan lingkaran dan garis miring putih; perkiraan tanda Sam’s Club.
+Lowe’s | approx | Kotak biru dengan atap putih berbentuk huruf V terbalik; perkiraan logo Lowe’s.
+Home Depot | approx | Kotak oranye dengan heksagon garis putih; perkiraan, bukan tulisan The Home Depot.
+Newegg | approx | Kotak kuning dengan lingkaran merah dan goresan putih; perkiraan tanda Newegg.
+B&H Photo | approx | Kotak biru dengan dua lingkaran putih; perkiraan, bukan monogram B&H yang sebenarnya.
+Dell | approx | Kotak biru dengan lingkaran dan garis putih; perkiraan huruf "D" ala Dell.
+Lenovo | approx | Kotak merah dengan persegi putih berongga; perkiraan, bukan bingkai merah Lenovo yang sebenarnya.
+Samsung | approx | Kotak biru dengan elips putih miring; perkiraan oval Samsung, bukan tulisan resminya.
+LEGO | approx | Kotak merah dengan balok putih dan dua titik; perkiraan balok LEGO, bukan permukaan stud resmi.
+Nike | approx | Kotak hitam dengan goresan putih menyerupai swoosh; perkiraan, bukan kurva Nike yang sebenarnya.
+Adidas | approx | Kotak hitam dengan tiga garis miring putih; perkiraan, bukan tiga pita Adidas resmi.
+Meijer | approx | Kotak biru dengan huruf V putih; perkiraan, bukan tulisan Meijer.
+Ulta Beauty | approx | Kotak biru-ungu dengan palang dan lingkaran emas; perkiraan, bukan tulisan ULTA.
+Sephora | approx | Kotak hitam dengan huruf A putih; perkiraan, bukan tulisan SEPHORA.
+Chewy | approx | Kotak biru dengan dua telinga dan senyum putih; perkiraan wajah, bukan ikon Chewy resmi.
+Wayfair | approx | Kotak ungu dengan segitiga putih dan garis dasar; perkiraan, bukan tulisan Wayfair.
+GameStop | approx | Kotak oranye dengan dua garis silang putih; perkiraan, bukan tanda GameStop resmi.
+Nordstrom | approx | Kotak hitam dengan garis N putih; perkiraan, bukan tulisan Nordstrom.
+Staples | approx | Kotak merah dengan kapsul putih; perkiraan, bukan tanda Staples hijau.
+Petco | approx | Kotak biru dengan dua telinga dan hidung putih; perkiraan wajah hewan, bukan logo Petco.
+Crocs | approx | Kotak biru dengan siluet sepatu putih dan lubang; perkiraan, bukan bentuk Crocs resmi.
+Under Armour | approx | Kotak hitam dengan dua lengkungan putih bersilang; perkiraan, bukan tanda UA yang sebenarnya.
+Bath & Body Works | approx | Kotak biru dengan botol putih dan dua batang kecil; perkiraan, bukan tulisan resmi.
+EcoFlow | approx | Kotak hijau dengan petir putih; perkiraan, bukan tanda EcoFlow resmi.
+Anker | approx | Kotak biru dengan lingkaran dan garis putih; perkiraan, bukan tulisan Anker.
+Dyson | approx | Kotak ungu dengan lingkaran kuning dan batang; perkiraan, bukan siluet Dyson resmi.
+Shark | approx | Kotak biru dengan sirip putih dan titik; perkiraan, bukan tanda SharkNinja resmi.
+Ninja | approx | Kotak hitam dengan segitiga putih berlubang; perkiraan, bukan tulisan Ninja.
+Keurig | approx | Kotak biru dengan mesin dan garis dasar putih; perkiraan, bukan logo Keurig.
+Casper | approx | Kotak biru-tua dengan kasur bulat garis putih; perkiraan, bukan tulisan Casper.
+Huel | approx | Kotak putih dengan dua lingkaran hitam; perkiraan, bukan tulisan HUEL.
+CeraVe | approx | Kotak biru dengan segitiga putih; perkiraan, bukan logo CeraVe resmi.
+Olipop | approx | Kotak oranye dengan tiga garis putih; perkiraan, bukan tulisan OLIPOP.
+Velotric | approx | Kotak hitam dengan dua roda dan rangka sepeda putih; perkiraan, bukan tanda Velotric.
+Yozma | approx | Kotak merah dengan huruf A putih berongga; perkiraan, bukan logo Yozma resmi.
+Govee | approx | Kotak hitam dengan busur hijau dan titik; perkiraan, bukan tulisan Govee.
+Keychron | approx | Kotak hitam dengan papan ketik putih dan garis tengah; perkiraan, bukan logo Keychron resmi.
+Baseus | approx | Kotak merah dengan lingkaran dan garis putih; perkiraan, bukan tulisan BASEUS.
+Aqara | approx | Kotak hijau dengan segitiga putih dan lubang; perkiraan, bukan tanda Aqara resmi.
+Tapo | approx | Kotak biru dengan lingkaran putih dan busur; perkiraan, bukan tulisan Tapo.
+Ember | approx | Kotak oranye dengan gelas putih dan garis; perkiraan, bukan logo Ember resmi.
+Namecheap | approx | Kotak merah dengan garis N putih; perkiraan, bukan tulisan Namecheap.
+Merrell | approx | Kotak biru dengan busur dan garis dasar putih; perkiraan, bukan logo Merrell resmi.
+Krispy Kreme | approx | Kotak merah dengan dua lingkaran konsentris; perkiraan donat, bukan tulisan Krispy Kreme.
+SamsClub.com | approx | Kotak biru dengan lingkaran dan garis miring putih; perkiraan tanda Sam’s Club.
+JCPenney | approx | Kotak biru dengan dua garis vertikal dan satu horizontal putih; perkiraan, bukan tulisan JCPenney.
+Coach Outlet | approx | Kotak merah dengan tas putih berongga; perkiraan, bukan tanda Coach resmi.
+Subway | approx | Kotak hijau dengan dua lengkungan putih; perkiraan, bukan logo Subway yang sebenarnya.
+Sonic | approx | Kotak merah dengan busur dan garis putih; perkiraan, bukan tulisan Sonic.
+Toko tanpa entri khusus | approx | Kotak membulat berwarna merek dengan huruf pertama putih; fallback huruf, bukan tanda merek.
 
-Dipakai pada kartu (26x26 px), halaman detail (30x30 px), dan baris tabel board (26x26 px).
-Tiap elemen ikon membawa atribut data-icon="brand" atau data-icon="fallback"; pembungkus span bertanda role="img" dan
-aria-label berisi nama toko.
+Jumlah akhir: 21 toko yang dipakai. Enam toko memakai data-icon="brand"; lima belas toko memakai "approx". Di tingkat deal, 61 deal memakai label brand dan 24 deal memakai label approx. Tidak ada bentuk SVG yang diubah — yang berubah hanya label dan cara iconKind memilih label itu.
+Jumlah entri bentuk di file ini: 62 toko + satu fallback generik; 6 brand, 56 approx, 1 fallback generik bertanda approx.
+Dipakai pada kartu (26x26 px), halaman detail (30x30 px), dan baris tabel board (26x26 px). Tiap SVG membawa atribut data-icon="brand" atau data-icon="approx"; pembungkus span bertanda role="img" dan aria-label berisi nama toko. Enam kartu teratas pada sampul memakai Target, Walmart, Woot, Coach Outlet, Macy’s, dan Walmart: tiga brand dan tiga approx.
