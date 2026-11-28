@@ -59,6 +59,8 @@ export const STORE_DOMAINS = {
   Namecheap: 'namecheap.com',
   Merrell: 'merrell.com',
   'Krispy Kreme': 'krispykreme.com',
+  Subway: 'subway.com',
+  Sonic: 'sonicdrivein.com',
 };
 
 // A short label for the two-letter tile on each card, so a card is identifiable before the name is read.
