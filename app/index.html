@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Underlist — Black Friday prices, read from the feeds</title>
+    <meta
+      name="description"
+      content="Underlist reads Black Friday deal feeds and lists every price the source actually printed, with the comparison price it was measured against."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#results">Skip to the list</a>
+
+    <header class="masthead">
+      <div class="masthead-in">
+        <div class="brand">
+          <span class="mark" aria-hidden="true">↓</span>
+          <div class="brand-text">
+            <h1>Underlist</h1>
+            <p class="tagline">
+              Every price here was printed by a deal feed. Nothing is estimated, nothing is guessed.
+            </p>
+          </div>
+        </div>
+        <dl class="stats" id="stats"></dl>
+      </div>
+    </header>
+
+    <main>
+      <div id="finder">
+        <section class="panel" aria-labelledby="bands-h">
+          <div class="panel-head">
+            <h2 id="bands-h">What the sources actually said</h2>
+            <p class="hint">Click a band to filter the list.</p>
+          </div>
+          <div class="bands" id="bands" role="group" aria-label="Filter by verdict"></div>
+        </section>
+
+        <section class="controls" aria-label="Search and filters">
+          <div class="field field-search">
+            <label for="q">Search</label>
+            <input id="q" type="search" placeholder="Product, store or source" autocomplete="off" spellcheck="false" />
+          </div>
+          <div class="field">
+            <label for="cat">Category</label>
+            <select id="cat"></select>
+          </div>
+          <div class="field">
+            <label for="store">Store</label>
+            <select id="store"></select>
+          </div>
+          <div class="field">
+            <label for="cut">Discount</label>
+            <select id="cut"></select>
+          </div>
+          <div class="field">
+            <label for="sort">Sort</label>
+            <select id="sort"></select>
+          </div>
+        </section>
+
+        <div class="meta-row">
+          <p class="meta" id="meta"></p>
+          <div class="chips" id="chips"></div>
+          <button id="reset" class="reset" type="button">Reset</button>
+        </div>
+
+        <section id="results" class="results" aria-live="polite"></section>
+      </div>
+
+      <div id="detail" class="detail" hidden></div>
+      <div id="board" class="board" hidden></div>
+    </main>
+
+    <footer class="foot">
+      <p>
+        Underlist reads the public deal feeds of
+        <span id="foot-sources">the sources below</span> and keeps only items published on or after
+        <time id="foot-window">27 Nov 2026, 00:42 UTC</time>. A price is listed only when the item's own text
+        printed it, and a comparison price only when that same text printed one beside it. Where a source gave one
+        price and nothing to compare it with, the card says <em>no history</em> instead of inventing a saving.
+      </p>
+      <p class="foot-note">
+        Store buttons appear only where the item text carried the store's own domain. Otherwise the store is named
+        with a <em>no direct link</em> mark, because the feed only carried an affiliate redirect and those are
+        never followed.
+      </p>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
